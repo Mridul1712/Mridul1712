@@ -1,55 +1,59 @@
 # 👋 Hi, I'm Mridul Jain
 
-💻 Backend Developer | Data-Driven Systems | Problem Solver
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Backend+Developer;Data-Driven+Systems;Always+Learning+New+Things" />
 
 ---
 
-## ⚡ What I Do
+## 🚀 About Me
 
-I build backend systems that process data efficiently, automate workflows, and deliver fast, reliable results. My focus is on writing clean, optimized code and turning ideas into working software.
+💻 Backend Developer focused on building efficient and scalable systems
+⚡ Passionate about optimizing performance and automating workflows
+📊 Interested in data-driven applications and real-world problem solving
 
 ---
 
-## 🚀 Featured Work
+## 🛠️ Tech Stack
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+---
+
+## 🚀 Projects
 
 ### 🔹 Product Authenticity Verification Platform
 
-A QR-based backend system designed to detect counterfeit products in real time
-
 * Processes **1000+ product records**
-* Achieves **< 2s response time**
-* Maintains **100% verification accuracy**
-* Improved system efficiency by **30%**
+* Response time **< 2 seconds**
+* Achieved **100% accuracy**
+* Improved efficiency by **30%**
 
 ---
 
 ### 🔹 AI-Based Resume Analyzer
 
-A backend tool that evaluates resumes and matches them with job requirements
-
-* Extracts **50+ technical skills automatically**
-* Generates match scores in **< 500 ms**
-* Reduces manual screening effort by **40%**
-* Provides actionable improvement insights
+* Extracts **50+ skills automatically**
+* Match score generation in **< 500 ms**
+* Reduced manual work by **40%**
+* Provides improvement insights
 
 ---
 
-## 🧠 Technical Skills
+## 📊 GitHub Stats
 
-**Languages:** Python, C++, PHP
-**Backend & Web:** Flask, HTML, CSS, JavaScript, AJAX
-**Libraries:** Pandas, NumPy, Scikit-learn, OpenCV, TensorFlow
-**Tools:** Git, VS Code
-**Database:** MySQL
+![Mridul's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
 
 ---
 
-## 📌 What I'm Focused On
+## 🔥 Streak Stats
 
-* Building scalable backend systems
-* Optimizing performance and response time
-* Working with data-driven applications
-* Strengthening core computer science fundamentals
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight)
 
 ---
 
@@ -60,4 +64,4 @@ A backend tool that evaluates resumes and matches them with job requirements
 
 ---
 
-💡 *I like solving real problems with simple and efficient solutions.*
+💡 *Building systems that solve real problems efficiently.*
